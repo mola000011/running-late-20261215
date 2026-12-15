@@ -1,7 +1,7 @@
-"""The cat's breakfast negotiation: stdlib only, deterministic."""
+"""The duck funeral procession: stdlib only, deterministic."""
 import os
 
-LINE = "My cat sat on my car keys and refused to move until breakfast was served, so my commute started with a negotiation."
+LINE = "I got stuck behind a duck funeral procession crossing the road \u2014 twenty ducks, one tiny coffin, and legally I couldn't overtake."
 
 
 def main() -> None:

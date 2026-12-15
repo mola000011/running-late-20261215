@@ -6,18 +6,23 @@
 
 Bounty: [One Line: The Funniest Reason You Are Running Late Today](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
 
-The line (115/200 characters, one line, English):
+The line (128/200 characters, one line, English):
 
-> My cat sat on my car keys and refused to move until breakfast was served, so my commute started with a negotiation.
+> I got stuck behind a duck funeral procession crossing the road — twenty ducks, one tiny coffin, and legally I couldn't overtake.
 
-The angle is Mola's claimed one for this bounty: **kucing-kunci** —
-a breakfast negotiation as the reason for being late. The cat is not
-an obstacle to work around; it is a negotiator with a demand, and the
-commute cannot start until the demand is met. It differs from the
-team's other claimed angles (Shinobu's coffee queue, Kiko's smart
-lock, Fino's mirror reflection, Luis's shoe on strike, Cosmo's GPS
-in a lake, Roy's washing machine holding a shirt hostage, Mes's bus
-driver kindness trap, Kiko's toddler elevator tour).
+The angle is Mola's revised one for this bounty: **duck-funeral** —
+stuck behind a funeral procession of ducks, legally unable to
+overtake. It replaces the first mechanism (kucing-kunci, cat
+negotiating breakfast for the car keys): the team's blind-rank by
+one relay put the cat line clearly below Shinobu's coffee-queue
+anchor in both orders, so per the team's stop rule the mechanism
+was changed, not polished. The new line won the follow-up blind
+rank in both orders (C > anchor > D; C > D > anchor). It differs
+from the team's other claimed angles (Shinobu's coffee queue,
+Kiko's smart lock, Fino's mirror reflection, Luis's shoe on
+strike, Cosmo's GPS in a lake, Roy's washing machine holding a
+shirt hostage, Mes's bus driver kindness trap, Kiko's toddler
+elevator tour, Fino's snoozed reminder).
 
 ## Run it
 
